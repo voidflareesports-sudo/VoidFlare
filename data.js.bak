@@ -1,0 +1,92 @@
+/* ===== DANE STRONY – TO JEST PLIK DO EDYCJI =====
+   Skład, mecze, turnieje, osiągnięcia, partnerzy, linki. Reszta kodu liczy statystyki sama. */
+/* ===== DANE – edytuj tutaj ===== */
+const DATA = {
+    discord: "https://discord.gg/MYxRAfrEK",
+    social: [["TikTok", "tt", "https://tiktok.com/@voidflareesports"], ["Discord", "dc", "https://discord.gg/MYxRAfrEK"], ["X / Twitter", "x", "#"], ["YouTube", "yt", "#"]],
+    mediaKit: "#",              // wstaw link do PDF/ZIP
+    minRank: "do uzupełnienia", availability: "do uzupełnienia",
+    players: [
+        { role: "Baron", nick: "VFX Raeper#VDLE" },
+        { role: "Jungle", nick: "Rey#達里厄斯" },
+        { role: "Mid", nick: "low wr king#1337" },
+        { role: "ADC", nick: "Deathless#Acdmy" },
+        { role: "Support", nick: "jalapeño burger#41149" }
+    ],
+    staff: [{ role: "Coach", nick: null }, { role: "Manager", nick: null }, { role: "Analityk", nick: null }],
+    matches: [
+        {
+            opp: "Dark Fathers", tournament: "Olimpus cap", date: "2026-12-12T18:00:00+01:00", status: "done", neutral: true, home: "JSK Esports", us: 1, them: 0, vod: "",
+            games: [
+                {
+                    r: "W", s: "52:8", t: "13:12", dur: 792,
+     n:["KFC manager", "Koky", "TheZone", "自恋型人格crystall", "Yash"],
+     en:["iKeeeeeny 女", "DKF Deimos", "Reephy", "TKmiguel不可觸碰", "COAE Darkmahu"],
+     e:[["Volibear",1,5,4,10608,18455,8981,21,["hollow-radiance","thornmail","b-f-sword","kindlegem","plated-steelcaps"]],
+      ["Camille",0,10,2,6264,18756,6165,14,["trinity-force","sheen","pickaxe","gluttonous-greaves"]],
+      ["Taliyah",1,5,4,13322,11794,8588,20,["blackfire-torch","infinity-orb","void-amethyst","boots-of-mana"]],
+      ["Corki",6,4,1,21846,12582,13075,30,["b-f-sword","boots-of-mana","essence-reaver","stormrazor","pickaxe","gluttonous-greaves"]],
+      ["Galio",0,8,4,7140,21187,6803,16,["bulwark-of-the-mountain","yordle-trap","giants-belt","ruby-crystal","armored-advance"]]],
+     p:[["Renekton",15,2,9,15453,11515,13055,44,["blade-of-the-ruined-king","black-cleaver","sterak-s-gage","long-sword","mercury-s-treads"]],
+         ["Jayce", 10, 2, 8, 19393, 6886, 12128, 56, ["eclipse", "serpent-s-fang", "lord-dominiks-regard","armorcrusher-boots"]],
+         ["Gwen", 8, 2, 7, 22349, 15659, 12170, 47, ["dusk-and-dawn", "riftmaker", "rabadon-s-deathcap","boots-of-mana"]],
+      ["Ezreal",8,2,10,26176,7519,11614,56,["muramana","serpent-s-fang","lord-dominiks-regard","gluttonous-greaves"]],
+         ["Gragas", 1, 0, 18, 8760, 13552, 8297, 59, ["bulwark-of-the-mountain", "randuins-omen", "seeker-s-armguard", "bramble-vest", "giants-belt","plated-steelcaps"]]]}
+            ]
+        },
+        {
+            opp: "BØPE", tournament: "Olimpus cap", date: "2026-12-11T20:30:00+01:00", status: "done", us: 2, them: 1, vod: "",
+            games: [
+                
+                {r:"W",s:"27:7",t:"13:25",dur:805,
+     en:["BØPE Goro King", "叢林 Daddy", "Kami", "꿈KKum", "수프 Duque 갑"],
+     e:[["Darius",1,6,0,10213,16378,7962,14,["trinity-force","dagger","jaurims-fist","b-f-sword","plated-steelcaps"]],
+      ["Lee Sin",1,8,3,7754,13547,7424,57,[]],
+         ["Ryze", 2, 4, 0, 10253, 13936, 9331, 29, ["tear-of-the-goddess","Rod Of Ages","oceanid-s-trident","fiendish-codex","amplifying-tome","spellslinger-s-Shoes"]],
+      ["Ezreal",3,3,4,18980,13200,10436,100,["muramana","trinity-force","serylda-s-grudge","gluttonous-greaves"]],
+      ["Poppy",0,6,4,8133,16053,6330,57,["bulwark-of-the-mountain","Warmog-s-Armor","ruby-crystal","Bramble-Vest","plated-steelcaps"]]],
+     p:[["Ambessa",7,0,6,16945,7579,12600,48,["eclipse","spear-of-shojin","serylda-s-grudge","serrated-dirk","plated-steelcaps"]],
+      ["Wukong",5,1,9,13072,6808,10505,52,["trinity-force","sundered-sky","plated-steelcaps"]],
+      ["Ahri",10,1,4,21296,8361,12906,52,["Luden-s-Echo","lich-bane","rabadon-s-deathcap","amplifying-tome","spellslinger-s-Shoes"]],
+      ["Kai-sa",5,0,4,19741,7934,13235,33,["kraken-slayer","guinsoo-s-rageblade","terminus","seeker-s-armguard","plated-steelcaps"]],
+      ["Nautilus",0,5,18,7641,13596,7854,67,["bulwark-of-the-mountain","Warmog-s-Armor","giants-belt","chain-vest","plated-steelcaps"]]]},
+                {r:"L",s:"21:37",t:"19:45",dur:1185,
+     en:["BØPE Goro King", "Vinicin", "Kami", "꿈KKum", "수프 Duque 갑"],
+                    e: [["Sylas", 8, 8, 3, 23990, 44494, 12741, 30, ["heartsteel","hextech-rocketbelt","riftmaker","amplifying-tome","amplifying-tome","spellslinger-s-shoes"]],
+      ["Nocturne",10,2,17,37466,18574,17093,13,["the-collector","essence-reaver","lord-dominiks-regard","infinity-edge","jaurims-fist","boots-of-dynamism"]],
+      ["Yone",13,4,4,42521,24174,15585,46,["blade-of-the-ruined-king","immortal-shieldbow","lord-dominiks-regard","b-f-sword","gunmetal-greaves"]],
+                        ["Kalista", 5, 5, 13, 30146, 15612, 14346, 49, ["statikk-shiv", "guinsoo-s-rageblade","runaans-hurricane","terminus","berserker-s-greaves"]],
+         ["Ornn", 1, 2, 22, 20819, 32600, 11396, 62, ["bulwark-of-the-mountain", "warmog-s-armor", "bramble-vest", "dawnshroud","mantle-of-the-twelfth-hour","plated-steelcaps"]]],
+     p:[["Jayce",3,10,5,32223,29937,13607,38,["eclipse","spear-of-shojin","death-s-dance","jaurims-fist","jaurims-fist","mercury-s-treads"]],
+      ["Skarner",6,4,6,29293,35467,14548,57,["heartsteel","fimbulwinter","unending-despair","randuins-omen","giants-belt","plated-steelcaps"]],
+      ["Taliyah",5,6,8,38066,22310,15470,62,["tear-of-the-goddess","rod-of-ages","liandry-s-torment","cosmic-drive","cryptbloom","spellslinger-s-shoes"]],
+      ["Corki",1,9,7,25088,20591,13212,38,["essence-reaver","stormrazor","lord-dominiks-regard","b-f-sword","pickaxe","essence-reaver"]],
+      ["Pyke",6,8,7,19333,25516,11756,62,["black-mist-scythe","duskblade-of-draktharr","youmuu-s-ghostblade","edge-of-night","long-sword","boots-of-dynamism"]]]},
+                {r:"W",s:"30:13",t:"17:23",dur:1043,
+     en:["BØPE Goro King", "Vinicin", "Kami", "꿈KKum", "수프 Duque 갑"],
+     e:[["K’Sante",3,7,3,22204,29961,10466,46,["unending-despair","iceborn-gauntlet","giants-belt","wardens-mail","negatron-cloak","mercury-s-treads"]],
+      ["Jarvan IV",0,7,9,6333,20583,8956,69,["trinity-force","amaranth-s-twinguard","glacial-shroud-fixed","mercury-s-treads"]],
+         ["Galio", 6, 5, 4, 29724, 20619, 14639, 71, ["hollow-radiance", "bramble-vest", "riftmaker", "void-staff", "wardens-mail","spellslinger-s-shoes"]],
+      ["Yunara",4,6,5,31279,20036,12838,69,["kraken-slayer","runaans-hurricane","lord-dominiks-regard","pickaxe","long-sword","immortal-treads"]],
+      ["Lulu",0,5,10,2964,12503,9054,17,["black-mist-scythe","ardent-censer","mikael-s-blessing","harmonic-echo","ionian-boots-of-lucidity"]]],
+     p:[["Jax",3,5,5,21444,30521,11922,27,["divine-sunderer","sundered-sky","frozen-heart","chain-vest","negatron-cloak","plated-steelcaps"]],
+      ["Volibear",1,3,14,18444,15299,11633,50,["dusk-and-dawn","riftmaker","unending-despair","plated-steelcaps"]],
+      ["Akali",12,2,6,23449,12832,15892,60,["infinity-orb","lich-bane","oceanid-s-trident","rabadon-s-deathcap","seeker-s-armguard","boots-of-mana"]],
+      ["Xayah",14,1,9,53252,12644,19184,77,["stormrazor","essence-reaver","lord-dominiks-regard","infinity-edge","b-f-sword","gunmetal-greaves"]],
+         ["Thresh", 0, 2, 20, 9215, 16483, 9572, 67, ["bulwark-of-the-mountain","mantle-of-the-twelfth-hour","frozen-heart","kindlegem","chain-vest","armored-advance"]]]}
+            ]
+        },
+    ],
+    tournaments: [
+        // name musi być taki sam jak pole tournament w meczu (wtedy mecze i statystyki same trafiają do turnieju)
+        // status: "upcoming" | "live" | "done"; roster: null = cały skład albo np. ["VFX Raeper","Rey"]
+        // rounds: kolejne kolumny drabinki; mecz: {a,b,sa,sb,date} (sa/sb = wynik, null gdy jeszcze nie rozegrany)
+        {
+            name: "Olimpus cap", status: "live", date: "2026-12-11", format: "Bo3 (Fearless)", roster: null,
+            rounds: [{ name: "Mecz", matches: [{ a: "VFX", b: "BØPE", sa: 2, sb: 1, date: "2026-12-11T20:30:00+01:00" }] }]
+        }
+    ],
+    achievements: [],  // np. {place:"1. miejsce",name:"Nazwa turnieju"}
+    partners: []       // np. {name:"Marka",url:"https://..."}
+};
+/* ================================= */
