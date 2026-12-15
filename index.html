@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>VoidFlare (VFX) – Wild Rift Esports</title>
+<meta name="description" content="Strona wizytówka polskiej organizacji e-sportowej VoidFlare (VFX), drużyny Wild Rift. Skład, wyniki meczów, rekrutacja, partnerzy i media kit.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="assets/logo.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#glowna" aria-label="VoidFlare – strona główna"><img src="assets/logo.webp" class="hl" alt="" width="54" height="54"><span class="wm"><b>VOIDFLARE</b><small>ESPORTS</small></span></a>
+  <nav aria-label="Główna"><a href="#roster">Roster</a><a href="#champions">Champions</a><a href="#turnieje">Turnieje</a><a href="#porownanie">Porównanie</a><a href="#o-nas">O nas</a><a href="#rekrutacja">Rekrutacja</a><a href="#partnerzy">Partnerzy</a></nav>
+  <div class="soc" id="soc"></div>
+  <div class="lg" role="group" aria-label="Język"><button type="button" data-l="pl">PL</button><button type="button" data-l="en">EN</button></div>
+  <a class="btn out hdrcta" href="#roster">Mój profil</a>
+  <a class="btn hdrcta" href="#partnerzy">Kontakt / Scrims <span aria-hidden="true">↗</span></a>
+  <button class="burger" id="bg" aria-label="Menu" aria-expanded="false">☰</button>
+ </div>
+ <div id="menu"><a href="#glowna">Start</a><a href="#roster">Roster</a><a href="#champions">Champions</a><a href="#turnieje">Turnieje</a><a href="#porownanie">Porównanie</a><a href="#o-nas">O nas</a><a href="#rekrutacja">Rekrutacja</a><a href="#partnerzy">Partnerzy i kontakt</a><a href="#roster">Mój profil</a></div>
+</header>
+
+<div class="ticker"><div class="wrap">
+ <div id="last"></div><div id="next"></div>
+</div></div>
+
+<main>
+<!-- HOME -->
+<div class="view" id="v-glowna">
+ <div class="hero"><div class="hbg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="wrap">
+  <div class="est"><img src="assets/logo.webp" class="sq" alt="VoidFlare Esports – logo" width="80" height="80"><span class="vr"></span><div><span>Est. 2022</span><span class="pu">EMEA · Wild Rift</span></div></div>
+  <h1>Rywalizacja na europejskiej scenie <em>Wild Rift.</em></h1>
+  <p>VoidFlare to polska organizacja Wild Rift. Pięć ról, jeden sztab i jeden cel — wygrywać w EMEA. Ambicja, precyzja i walka o zwycięstwo w każdym meczu.</p>
+  <div class="acts"><a class="btn" href="#roster">Poznaj skład</a><a class="btn ghost" href="#partnerzy">Współpraca / Media Kit</a></div>
+ </div></div>
+ <section><div class="wrap"><h2>Aktualne turnieje</h2><div id="homeT"></div></div></section>
+ <section><div class="wrap"><h2>Najlepsi zawodnicy</h2><div id="homeTop"></div></div></section>
+ <section><div class="wrap"><h2>Statystyki</h2>
+  <div class="grid stats stats4">
+   <div class="card"><div class="num" id="sp">0</div><div class="mut">Zawodników na stronie</div></div>
+   <div class="card"><div class="num" id="st">0</div><div class="mut">Rozegranych turniejów (także trwających)</div></div>
+   <div class="card"><div class="num" id="mc">0</div><div class="mut">Rozegrane mecze w bazie</div></div>
+   <div class="card"><div class="num" id="wr">—</div><div class="mut">Winrate w oficjalnych meczach</div></div>
+  </div>
+  <div class="card login" id="login" aria-live="polite"></div></div></section>
+  <section><div class="wrap"><h2>Partnerzy</h2><div class="partners" id="pt"></div></div></section>
+</div>
+
+<!-- ROSTER -->
+<div class="view" id="v-roster"><section><div class="wrap">
+ <h2>Skład</h2><div class="chips" id="rtabs"></div><div class="grid g5" id="fullRoster"></div>
+</div></section></div>
+
+<!-- CHAMPIONS -->
+<div class="view" id="v-champions"><section><div class="wrap">
+ <h2>Champions</h2><div id="chInfo"></div>
+ <div id="chPick"></div><div id="chBan"></div><div id="chWin"></div>
+</div></section></div>
+
+<!-- POROWNANIE -->
+<div class="view" id="v-porownanie"><section><div class="wrap">
+ <h2>Porównanie zawodników</h2><div id="kp"></div>
+</div></section></div>
+
+<!-- TURNIEJE -->
+<div class="view" id="v-turnieje"><section><div class="wrap">
+ <h2>Turnieje</h2><div id="tl"></div><div id="td" hidden></div>
+</div></section></div>
+
+<!-- O NAS -->
+<div class="view" id="v-o-nas"><section><div class="wrap" style="max-width:720px">
+ <h2>O nas</h2>
+ <p>VoidFlare (VFX) to organizacja e-sportowa skupiona na Wild Rift. Stawiamy na regularną grę, jasną komunikację i rozwój zawodników, którzy tworzą skład.</p>
+ <p>Nasz cel to stała obecność w turniejach, własna rozpoznawalność graczy oraz współpraca z partnerami, którym zależy na młodej, aktywnej scenie.</p>
+ <h2 style="margin-top:36px">Osiągnięcia</h2>
+ <div id="ach"></div>
+</div></section></div>
+
+<!-- REKRUTACJA -->
+<div class="view" id="v-rekrutacja"><section><div class="wrap">
+ <h2>Rekrutacja i tryouty</h2>
+ <div class="card" style="max-width:560px;margin-bottom:20px"><b>Wymagania</b>
+  <ul class="clean"><li>Minimalna ranga: <span id="rank"></span></li><li>Dostępność na scrimy: <span id="avail"></span></li><li>Mile widziani: zawodnicy, analitycy, graficy</li></ul></div>
+ <form class="card" data-kind="Rekrutacja">
+  <label>Nick w grze<input name="Nick" required></label>
+  <label>Rola<select name="Rola"><option>Zawodnik</option><option>Analityk</option><option>Grafik</option></select></label>
+  <label>Ranga<input name="Ranga" placeholder="np. Diamond"></label>
+  <label>Kontakt (Discord)<input name="Discord" required></label>
+  <label>Kilka słów o sobie<textarea name="Opis" rows="3"></textarea></label>
+  <button class="btn" type="submit">Wyślij zgłoszenie</button><div class="note" hidden></div>
+ </form>
+</div></section></div>
+
+<!-- PARTNERZY -->
+<div class="view" id="v-partnerzy"><section><div class="wrap">
+ <h2>Partnerzy i kontakt</h2>
+ <div class="grid g3" style="margin-bottom:30px">
+  <div class="card"><b>Dla sponsorów</b><p class="mut">Pokazujemy markę przy meczach, w mediach społecznościowych i na koszulkach. Szczegóły wyślemy po kontakcie.</p></div>
+  <div class="card"><b>Media kit</b><p class="mut">Wektorowe logo, kody kolorów (#111111, #6A4C93, #252229, #D1D4D9, #3C3345), mockupy koszulek i prezentacja.</p><a class="btn ghost" id="mk" href="#">Pobierz media kit</a></div>
+  <div class="card"><b>Scrimy i turnieje</b><p class="mut">Napisz do nas formularzem. Odpowiadamy na Discordzie.</p></div>
+ </div>
+ <form class="card" data-kind="Kontakt">
+  <label>Typ zapytania<select name="Typ"><option>Scrim</option><option>Sponsoring / biznes</option><option>Turniej</option></select></label>
+  <label>Imię / organizacja<input name="Nadawca" required></label>
+  <label>Kontakt (Discord lub e-mail)<input name="Kontakt" required></label>
+  <label>Wiadomość<textarea name="Wiadomość" rows="4" required></textarea></label>
+  <button class="btn" type="submit">Wyślij zapytanie</button><div class="note" hidden></div>
+ </form>
+</div></section></div>
+</main>
+
+<dialog id="pm" aria-label="Statystyki zawodnika"><div class="pi" id="pmb"></div></dialog>
+
+<footer><div class="wrap row"><a class="logo" href="#glowna"><img src="assets/logo.webp" alt="VoidFlare Esports" width="72" height="72" style="mix-blend-mode:lighten"></a><div class="soc" id="soc2"></div><span class="mut">© 2026 VoidFlare</span></div></footer>
+
+<script src="js/champions.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/cards.js"></script>
+<script src="js/site-init.js"></script>
+<script src="js/champions.js"></script>
+<script src="js/items.js"></script>
+<script src="js/data.js"></script>
+<script src="js/matches.js"></script>
+<script src="js/player-modal.js"></script>
+<script src="js/tournaments.js"></script>
+<script src="js/events.js"></script>
+<script src="js/compare.js"></script>
+<script src="js/rankings.js"></script>
+<script src="js/app.js"></script>
+<script src="js/login.js"></script>
+<script src="js/router.js"></script>
+<script src="js/i18n.js"></script>
+</body>
+</html>
